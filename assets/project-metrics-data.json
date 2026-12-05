@@ -1,14 +1,14 @@
 {
   "username": "Jacobinwwey",
-  "generated_at_utc": "2026-12-04T03:29:16Z",
+  "generated_at_utc": "2026-12-05T11:03:42Z",
   "window_days": 30,
   "exclude_update_repos": [
     "Jacobinwwey"
   ],
   "totals_30d": {
-    "updated_repos": 2,
-    "commits": 4,
-    "changed_lines": 719
+    "updated_repos": 3,
+    "commits": 6,
+    "changed_lines": 4079
   },
   "top_loc_repos": [
     {
@@ -29,6 +29,11 @@
     }
   ],
   "top_activity_repos": [
+    {
+      "name": "KxreaderPDFExtract",
+      "commits": 2,
+      "changed_lines": 3360
+    },
     {
       "name": "dsh-NotEMD",
       "commits": 1,
